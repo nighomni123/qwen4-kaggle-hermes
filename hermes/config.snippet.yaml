@@ -1,0 +1,24 @@
+# Merge these sections into ~/.hermes/config.yaml
+# Requires QWEN4_KAGGLE_API_KEY in ~/.hermes/.env
+
+model:
+  default: YOUR_MODEL_ID
+  provider: custom:qwen4-kaggle
+  base_url: https://example.invalid/v1
+  context_length: 131072
+
+providers:
+  qwen4-kaggle:
+    name: Qwen4-35B-A3B (Kaggle)
+    base_url: https://example.invalid/v1
+    key_env: QWEN4_KAGGLE_API_KEY
+    api_mode: chat_completions
+    default_model: YOUR_MODEL_ID
+    context_length: 131072
+    models:
+      YOUR_MODEL_ID:
+        context_length: 131072
+
+agent:
+  # Qwen4 llama-server chat template supports: low, high, xhigh (rejects medium with HTTP 400)
+  reasoning_effort: low

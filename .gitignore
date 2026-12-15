@@ -1,0 +1,24 @@
+# Secrets and local credentials
+.env
+*.secret
+*.key
+.qwen4-endpoint.json
+
+# Wrangler / Node artifacts
+.wrangler/
+node_modules/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS files
+.DS_Store
+
+.dev.vars*
+.env.*
+!.env.example
+*.bundle
+.ipynb_checkpoints/
+*.log

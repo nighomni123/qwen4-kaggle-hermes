@@ -1,0 +1,18 @@
+{
+  "id": "your-username/qwen4-35b-a3b-llama-server",
+  "title": "qwen4-35b-a3b-llama-server",
+  "code_file": "run_qwen4.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "your-username/your-cache"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
